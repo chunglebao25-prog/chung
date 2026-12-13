@@ -1,0 +1,15 @@
+{
+  "name": "voice-controller-pro",
+  "version": "3.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --max-old-space-size=420 index.js"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.1.4",
+    "https-proxy-agent": "^7.0.5",
+    "socks-proxy-agent": "^8.0.4",
+    "@discordjs/voice": "^0.17.0",
+    "libsodium-wrappers": "^0.7.13"
+  }
+}
